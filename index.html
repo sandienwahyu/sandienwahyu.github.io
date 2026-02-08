@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light fixed-top p-3 py-lg-1" data-bs-theme="light" id="main-nav">
+        <div class="container">
+            <!-- Navbar Button -->
+            <a href="#" class="navbar-brand fw-bold">my<span class="text-primary">Portfolio</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Menu -->
+            <div class="offcanvas offcanvas-top bg-light" tabindex="-1" id="navbarMenu" data-bs-theme="light">
+                <div class="container">
+                    <div class="offcanvas-header py-4">
+                        <h5 class="fw-bold mb-0">
+                            my<span class="text-primary">Portfolio</span>
+                        </h5>
+                        <button class="btn-close" type="button" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                    <div class="offcanvas-body justify-content-end py-2" id="navnav">
+                        <ul class="navbar-nav gap-3">
+                            <li class="nav-item">
+                                <a href="#hero" class="nav-link fs-5" aria-current="page">
+                                    <span class="nav-text">Home</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#about" class="nav-link fs-5">
+                                    <span class="nav-text">About</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#skill" class="nav-link fs-5">
+                                    <span class="nav-text">Skills</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#project" class="nav-link fs-5">
+                                    <span class="nav-text">Projects</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#contact" class="nav-link fs-5">
+                                    <span class="nav-text">Contact</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <header id="hero" class="d-flex align-items-center text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold animate-fade-in-up">Hi, I'm <span class="text-primary">Sandien Wahyu</span></h1>
+            <p class="lead animate-fade-in-up delay-1">I’m learning frontend development and love experimenting with layouts, components, and small UI details.</p>
+            <p class="mb-4 animate-fade-in-up delay-1">This portfolio is a collection of things I’ve built while sharpening my skills step by step.</p>
+            <a href="#project" class="btn btn-primary btn-lg animate-fade-in-up delay-2" role="button">View my works</a>
+        </div>
+    </header>
+
+    <!-- About Content -->
+    <section id="about" class="mb-2">
+        <div class="container-fluid shadow-top">
+            <div class="row bg-white justify-content-between align-items-center container mx-auto py-2">
+                <div class="col-12">
+                    <h2 class="display-4 text-center p-2">It's Me</h2>
+                </div>
+
+                <div class="col-12 col-md-4 my-3">
+                    <img src="assets/img/undraw_finance-guy-avatar_vhop.svg" alt="Profpic" class="img-fluid w-50 w-md-100 mx-auto d-block">
+                </div>
+
+                <div class="col-12 col-md-7">
+                    <ul class="list-group list-group-flush text-center resp-text">
+                        <li class="list-group-item"><span class="fw-bold">Name</span> Sandien Wahyu A</li>
+                        <li class="list-group-item"><span class="fw-bold">Nationality</span> Indonesian</li>
+                        <li class="list-group-item"><span class="fw-bold">Job/Role</span> Frontend Developer</li>
+                        <li class="list-group-item"><span class="fw-bold">Currently</span> Learning Javascript</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Content -->
+    <section id="skill" class="">
+        <div class="container-fluid bg-white">
+            <div class="container mx-auto">
+                <h2 class="display-4 text-center p-2">My Skills</h2>
+
+                <div class="row justify-content-center">
+                    <div class="col col-6 col-md-4 col-lg-2 img-box">
+                        <img src="assets/img/Microsoft_Excel-Logo.wine.png" alt="excel" class="img-fluid" id="excel">
+                    </div>
+                    <div class="col col-6 col-md-4 col-lg-2">
+                        <img src="assets/img/HTML5_logo_and_wordmark.svg.png" alt="html" class="img-fluid" id="html">
+                    </div>
+                    <div class="col col-6 col-md-4 col-lg-2">
+                        <img src="assets/img/css10.svg" alt="css" class="img-fluid" id="css">
+                    </div>
+                    <div class="col col-6 col-md-4 col-lg-2">
+                        <img src="assets/img/Bootstrap_logo.svg.png" alt="bootstrap" class="img-fluid" id="bootstrap">
+                    </div>
+                    <div class="col col-6 col-md-4 col-lg-2">
+                        <img src="assets/img/tailwind.svg" alt="tailwind" class="img-fluid" id="tailwind">
+                    </div>
+                    <div class="col col-6 col-md-4 col-lg-2">
+                        <img src="assets/img/javascript-logo.svg" alt="javascript" class="img-fluid" id="javascript">
+                    </div>
+                    <div class="col col-6 col-md-4 col-lg-2">
+                        <img src="assets/img/php.svg" alt="php" class="img-fluid" id="php">
+                    </div>
+                    <div class="col col-6 col-md-4 col-lg-2">
+                        <img src="assets/img/mysql-icon.webp" alt="sql" class="img-fluid" id="sql">
+                    </div>
+                    
+                </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Projects Content -->
+    <section id="project" class="mb-2">
+        <div class="container-fluid py-3 bg-light">
+            <h2 class="display-4 text-center pb-2">Projects Done</h2>
+            <div class="row mx-auto justify-content-center">
+                <div class="col-4 col-lg-3">
+                    <div class="card text-center">
+                        <img src="assets/img/projects img/web portfolio.png" class="card-img-top" alt="web portfolio">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Portfolio</h5>
+                            <p class="card-text">First portfolio I made for practicing my skills</p>
+                            <a href="#" class="btn btn-primary">Visit</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 col-lg-3">
+                    <div class="card text-center">
+                        <img src="assets/img/projects img/web portfolio.png" class="card-img-top" alt="web portfolio">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Portfolio</h5>
+                            <p class="card-text">First portfolio I made for practicing my skills</p>
+                            <a href="#" class="btn btn-primary">Visit</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 col-lg-3">
+                    <div class="card text-center">
+                        <img src="assets/img/projects img/web portfolio.png" class="card-img-top" alt="web portfolio">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Portfolio</h5>
+                            <p class="card-text">First portfolio I made for practicing my skills</p>
+                            <a href="#" class="btn btn-primary">Visit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <footer id="contact">
+        <div class="container-fluid bg-primary-subtle my-0 shadow-lg">
+            <div class="container mx-auto">
+                <div class="row justify-content-center">
+                    <div class="col-3 text-center pt-4"><a href="https://wa.me/+6281259212253" target="_blank" class="link-opacity-50-hover link-underline link-underline-opacity-0">
+                        <span class="display-2"><i class="bi bi-whatsapp"></i></span>
+                        <span class="h3 d-none d-lg-block">Whatsapp</span>
+                    </a></div>
+                    <div class="col-3 text-center pt-4"><a href="https://instagram.com/sandien26" target="_blank" class="link-opacity-50-hover link-underline link-underline-opacity-0">
+                        <span class="display-2"><i class="bi bi-instagram"></i></span>
+                        <span class="h3 d-none d-lg-block">Instagram</span>
+                    </a></div>
+                    <div class="col-3 text-center pt-4"><a href="https://x.com/sandien26" target="_blank" class="link-opacity-50-hover link-underline link-underline-opacity-0">
+                        <span class="display-2"><i class="bi bi-twitter-x"></i></span>
+                        <span class="h3 d-none d-lg-block">Twitter</span>
+                    </a></div>
+                    <div class="col-3 text-center pt-4"><a href="https://linkedin.com" target="_blank" class="link-opacity-50-hover link-underline link-underline-opacity-0">
+                        <span class="display-2"><i class="bi bi-linkedin"></i></span>
+                        <span class="h3 d-none d-lg-block">Linkedin</span>
+                    </a></div>
+                </div>
+                <h2 class="text-primary-emphasis display-3 text-center p-3 fw-bold">Contact Me</h2>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="assets/js/scripit.js"></script>
+</body>
+</html>
